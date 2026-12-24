@@ -1,6 +1,6 @@
 # The shortest path begins with the widest view.
 
-**Experience · Imagination · Measurable Progress**
+**See the whole. Find the simple.**
 
 Practical experiments at the intersection of human learning, decision-making and performance.
 
