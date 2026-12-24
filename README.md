@@ -9,7 +9,7 @@ Practical experiments at the intersection of human learning, decision-making and
 | Project | What it explores | Try it |
 | :--- | :--- | :--- |
 | **[Beyond71](https://github.com/tomerdabh-tech/beyond71)** | Intelligence through experience: contextual decisions, artificial imagination and uncertainty. An open-source research prototype, not an AGI claim. | [Live experience lab](https://tomerdabh-tech.github.io/beyond71/demo/) · [Research discussion](https://github.com/tomerdabh-tech/beyond71/discussions/4) |
-| **[Evolution Performance](https://github.com/tomerdabh-tech/evolution-performance)** | Privacy-first cycling and endurance analytics: training, recovery and performance trends. Uses synthetic example data. | [Code and documentation](https://github.com/tomerdabh-tech/evolution-performance) |
+| **[Evolution Performance](https://github.com/tomerdabh-tech/evolution-performance)** | **Built for your next moment.** A personal wellness mentor designed to connect body metrics, habits and how you feel with your next activity, helping you prepare for everyday life with greater energy, focus and balance. | [Code and documentation](https://github.com/tomerdabh-tech/evolution-performance) |
 
 ## Current focus
 
