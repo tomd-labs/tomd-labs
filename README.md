@@ -1,4 +1,4 @@
-# Tom D
+# The shortest path begins with the widest view.
 
 **Experience · Imagination · Measurable Progress**
 
