@@ -1,4 +1,4 @@
-# Applied AI & Performance
+# Tom D
 
 **Experience · Imagination · Measurable Progress**
 
