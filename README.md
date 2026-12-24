@@ -1,8 +1,8 @@
-# Tomer Dabh
+# Applied AI & Performance
 
-**Business Development · Strategy · Operations · Applied AI**
+**Experience · Imagination · Measurable Progress**
 
-I build practical experiments at the intersection of human learning, decision-making, business systems and performance. My background spans more than a decade in business development, consulting, strategy and operations.
+Practical experiments at the intersection of human learning, decision-making and performance.
 
 ## Projects
 
