@@ -4,6 +4,8 @@
 
 Turning ideas into research, and research into action.
 
+**[TOMD Labs — official website](https://tomdlabs.com/)** · [Research journal and topics](https://tomdlabs.com/topics/)
+
 **The shortest path begins with the widest view.**
 
 **See the whole. Find the simple.**
