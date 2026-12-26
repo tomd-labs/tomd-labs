@@ -12,6 +12,12 @@ Turning ideas into research, and research into action.
 
 Practical experiments at the intersection of human learning, decision-making and performance.
 
+## Official channels
+
+[Website](https://tomdlabs.com) · [YouTube](https://www.youtube.com/@tomdlabs) · [Instagram](https://www.instagram.com/tomdlabs/) · [Facebook](https://www.facebook.com/profile.php?id=61597921656247) · [X](https://x.com/tomdlabs) · [Threads](https://www.threads.com/@tomdlabs) · [Pinterest](https://www.pinterest.com/tomdlabs) · [GitHub](https://github.com/tomd-labs) · [Bluesky](https://bsky.app/profile/tomd-labs.bsky.social)
+
+[Explore the journal](https://tomdlabs.com/blog/) · [Search the research](https://tomdlabs.com/discover/) · [Browse our sources](https://tomdlabs.com/sources/)
+
 ## Projects
 
 | Project | What it explores | Try it |
